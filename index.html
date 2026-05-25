@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Otaku Tracker</title>
+</head>
+
+<body>
+    <h1>Otaku Tracker</h1>
+    <form id="anime-container">
+        <div id="container">
+            <label>Anime Title: </label>
+            <input type="text" placeholder="Enter anime title" id="anime-name"><br><br>
+            <label>Episode Count: </label>
+            <input type="number" placeholder="Current episode" id="current-ep"><br><br>
+            <label>Total Episode Count: </label>
+            <input type="number" placeholder="Total episodes" id="total-ep"><br><br>
+            <label>Rating</label>
+            <input type="number" min="0" max="10" placeholder="0-10" id="rating"><br><br>
+            <label>Status</label>
+            <select id="status">
+                <option value="watching">Watching</option>
+                <option value="completed">Completed</option>
+                <option value="on-hold">On Hold</option>
+                <option value="dropped">Dropped</option>
+            </select><br><br>
+            <button type="button" id="save-btn">save</button>
+            <button type="button" id="clear-btn">clear</button>
+        </div>
+    </form>
+    <div id="list-container"></div>
+    <script src="script.js"></script>
+</body>
+
+</html>
